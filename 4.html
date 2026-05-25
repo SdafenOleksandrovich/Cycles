@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Парні номери</title>
+</head>
+<body>
+
+<textarea id="myTextarea" placeholder="Введіть 10 цілих чисел через кому"></textarea>
+<button onclick="getArray()">Отримати масив</button>
+
+<script>
+function getArray() {
+    const text = document.getElementById("myTextarea").value;
+    const delimiter = ",";
+
+    const array = text
+        .split(delimiter)
+        .map(item => parseInt(item.trim()))
+        .filter(item => !isNaN(item));
+
+    console.log("Масив:", array);
+
+    console.log("Елементи з парним номером:");
+
+
+    for(let i = 1; i < array.length; i += 2){
+        console.log(array[i]);
+    }
+}
+</script>
+
+</body>
+</html>

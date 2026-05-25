@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Доход за лето</title>
+</head>
+<body>
+
+<script>
+    let income = [];
+
+
+    for(let i = 0; i < 12; i += 1){
+        income.push(Math.floor(Math.random() * 9000) + 1000);
+    }
+
+    console.log("Доход по месяцам:", income);
+
+
+    let summerIncome = income[5] + income[6] + income[7];
+
+    console.log("Доход за летние месяцы:", summerIncome);
+
+</script>
+
+</body>
+</html>
