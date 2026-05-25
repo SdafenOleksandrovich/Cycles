@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Обчислення виразу</title>
+</head>
+<body>
+
+    x: <input type="text" id="x" value="2"><br><br>
+    <button id="btn">Обчислити</button>
+    <p id="result"></p>
+
+    <script>
+        let btn = document.getElementById("btn");
+        btn.addEventListener("click", fnc);
+
+        function fnc() {
+            let x = parseFloat(document.getElementById("x").value);
+
+            let res = 2 * Math.pow(x, 4)
+                    - 3 * Math.pow(x, 3)
+                    + 4 * Math.pow(x, 2)
+                    - 5 * x
+                    + 6;
+
+            document.getElementById("result").innerHTML =
+                "Значення виразу = " + res;
+        }
+    </script>
+
+</body>
+</html>

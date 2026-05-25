@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Периметр квадрата</title>
+</head>
+<body>
+
+    r: <input type="text" id="r" value="1"><br>
+    <button id="btn">Send</button>
+    <p id="result1"></p>
+    <p id="result2"></p>
+
+    <script>
+        let btn = document.getElementById("btn");
+        btn.addEventListener("click", fnc);
+
+        function fnc() {
+            let r = parseFloat(document.getElementById("r").value);
+            let L = 2 * Math.PI * r;
+            let S = Math.PI * r * r;
+
+
+            let res1 = document.getElementById("result1");
+            let res2 = document.getElementById("result2");
+            res1.innerHTML = "Довжина кола = " + L;
+            res2.innerHTML = "Площа кола = " + S;
+        }
+    </script>
+
+</body>
+</html>

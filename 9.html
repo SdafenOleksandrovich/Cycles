@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Периметр квадрата</title>
+</head>
+<body>
+
+    a: <input type="text" id="a" value="1"><br>
+    <button id="btn">Send</button>
+    <p id="result"></p>
+
+    <script>
+        let btn = document.getElementById("btn");
+        btn.addEventListener("click", fnc);
+
+        function fnc() {
+            let a = parseFloat(document.getElementById("a").value);
+            let P = 4 * a;
+
+            let res = document.getElementById("result");
+            res.innerHTML = "Периметр квадрата = " + P;
+        }
+    </script>
+
+</body>
+</html>

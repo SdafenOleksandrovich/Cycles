@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Сума модулів</title>
+</head>
+<body>
+
+    a: <input type="text" id="a" value="-2"><br>
+    b: <input type="text" id="b" value="3"><br>
+    c: <input type="text" id="c" value="-4"><br><br>
+
+    <button id="btn">Обчислити</button>
+    <p id="result"></p>
+
+    <script>
+        let btn = document.getElementById("btn");
+        btn.addEventListener("click", fnc);
+
+        function fnc() {
+            let a = parseFloat(document.getElementById("a").value);
+            let b = parseFloat(document.getElementById("b").value);
+            let c = parseFloat(document.getElementById("c").value);
+
+            let S = Math.abs(a) + Math.abs(b) + Math.abs(c);
+
+            let res = document.getElementById("result");
+            res.innerHTML = "Сума модулів = " + S;
+        }
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,33 @@
+!<!DOCTYPE html>
+<html lang="en">
+    <head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Відстань між точками</title>
+
+    </head>
+    <body>
+        a: <input type="text" id="a" value="111"><br>
+        <button id="btn">Обчислити</button>
+        <p id="result"></p>
+
+        <script>
+        let btn = document.getElementById("btn");
+
+        btn.addEventListener("click", fnc);
+
+        function fnc() {
+            let a = parseFloat(document.getElementById("a").value);
+
+            let last = a % 10;
+            let middle = Math.floor(a / 10) % 10;
+            let first = Math.floor(a / 100);
+
+            let res = first * last * middle;
+
+            document.getElementById("result").innerHTML = "добуток цифр цього числа = " + res;
+        }
+    </script>
+    </body>
+</html>

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Час</title>
+</head>
+<body>
+
+    a: <input type="text" id="a" value="5000"><br><br>
+
+    <button id="btn">Обчислити</button>
+
+    <p id="result"></p>
+    
+
+    <script>
+        let btn = document.getElementById("btn");
+        btn.addEventListener("click", fnc);
+
+        function fnc() {
+            let a = parseInt(document.getElementById("a").value);
+
+            let hour = Math.floor(a / 3600);
+            let minut = Math.floor((a % 3600) / 60);
+            let second = (a % 3600) % 60;
+
+            document.getElementById("result").innerHTML =
+                "Результат = " + hour + " год. " +
+                minut + " хв. " +
+                second + " сек.";
+        }
+    </script>
+
+</body>
+</html>
